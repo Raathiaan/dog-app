@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.angular",
+    "\\public",
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\chiens",
+    "\\src\\app\\chiens\\fiche-chien",
+    "\\src\\app\\chiens\\liste-chiens"
+  ],
+  "SelectedNode": "\\.gitignore",
+  "PreviewInSolutionExplorer": false
+}

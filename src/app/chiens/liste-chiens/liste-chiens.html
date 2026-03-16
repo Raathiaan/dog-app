@@ -1,0 +1,12 @@
+<p><h1>Mes chiens</h1>
+
+@for (chien of chiens; track chien.nom; let i =$index){
+  <p>{{chien.nom}} - {{chien.race}} - {{chien.age ?? 'Inconnu'}} ans</p>
+    <button (click)="voirFiche(i)">Voir la fiche</button>
+    <button (click)="supprimerChien(i)">Supprimer</button>
+}
+<h2>Ajouter un chien</h2>
+<input [(ngModel)]="nomNouveauChien" placeholder="Nom"/>
+<input [(ngModel)]="raceNouveauChien" placeholder="Race"/>
+<input [(ngModel)]="ageNouveauChien" type="number" placeholder="Age"/>
+<button (click)="ajouterChien(nomNouveauChien, raceNouveauChien, ageNouveauChien)">Ajouter</button>
